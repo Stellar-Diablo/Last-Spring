@@ -1,0 +1,26 @@
+
+state={
+	id=1050
+	name="STATE_1050" # Croatia
+	manpower = 2224400
+	
+	state_category = town
+
+	history={
+		owner = YUG
+		add_core_of = YUG
+		add_core_of = SER
+		add_core_of = CRO
+		add_core_of = VOJ
+
+		victory_points = {
+			11577 2
+		}
+	}
+
+	provinces={
+		11577 11580
+	}
+
+	local_supplies=0.0 
+}

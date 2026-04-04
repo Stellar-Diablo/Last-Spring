@@ -1,0 +1,10 @@
+spriteTypes = {
+	frameAnimatedSpriteType = {
+		name = "GFX_dog"
+		texturefile = "gfx/interface/toilet.png"
+		noOfFrames = 24
+		animation_rate_fps = 24
+		looping = yes
+		play_on_show = yes
+	}
+}

@@ -1,0 +1,29 @@
+
+state = {
+	id = 563
+	name = "STATE_563" # Chita
+	manpower = 1044310
+	state_category = rural
+	resources = {
+		steel=9 # was: 12
+		chromium=8 # was: 10
+	}
+
+	history = {
+		owner = SOV
+		victory_points = {
+			4705 1 
+		}
+		buildings = {
+			infrastructure = 2
+			air_base = 2
+		}
+		add_core_of = SOV
+	}
+
+	provinces = {
+		1672 4677 4705 4719 7725 7786 7860 10559 10683 12622  
+	}
+
+	local_supplies = 0.0 
+}
