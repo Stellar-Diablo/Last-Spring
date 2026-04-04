@@ -1,0 +1,13 @@
+SIB_collapse = {
+
+	allowed = {
+		original_tag = SIB
+		NOT = { has_cosmetic_tag = SIB_west_siberian_republic }
+	}
+
+	visible = {
+		original_tag = SIB
+		NOT = { has_cosmetic_tag = SIB_west_siberian_republic }
+	}
+
+}

@@ -1,0 +1,153 @@
+SIB_collapse = {
+
+	SIB_instability = {
+
+		days_mission_timeout = 4
+		
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		activation = {
+
+			AND = {
+				original_tag = SIB
+				#NOT = { has_country_flag = PLACEHOLDER }
+				NOT = { has_cosmetic_tag = SIB_west_siberian_republic }
+			}
+
+		} 
+
+		timeout_effect = {
+			add_to_variable = { var = siberia_collapse value = 1 }
+
+			if = {
+
+				limit = { 
+					check_variable = {
+						var = siberia_collapse
+						value = 100
+						compare = greater_than_or_equals
+					}
+				}
+				###Раздел сибири
+				SIB = {
+					
+					set_cosmetic_tag = SIB_west_siberian_republic
+					country_event = {
+						id = Siberia.1
+						days = 1
+					}
+
+					set_capital = {
+						state = 653
+					}
+					set_politics = {
+						ruling_party = neutrality
+						elections_allowed = no
+					}
+					set_political_party = {
+						ideology = democratic
+						popularity = 47
+					}
+					set_political_party = {
+						ideology = militarism
+						popularity = 10
+					}
+					set_political_party = {
+						ideology = war_communism
+						popularity = 18
+					}
+					set_political_party = {
+						ideology = communism
+						popularity = 12
+					}
+					set_political_party = {
+						ideology = fascism
+						popularity = 11
+					}
+					set_political_party = {
+						ideology = neutrality
+						popularity = 2
+					}
+
+					release = YAM
+					set_autonomy = {
+						target = YAM
+						autonomy_state = autonomy_puppet
+					}
+					YAM = {
+						set_politics = {
+							ruling_party = democratic
+							elections_allowed = no
+						}
+					}
+
+					release = TAN
+					release = ALT
+
+					if = {
+						limit = { 563 = { is_controlled_by = COC } }
+						563 = { 
+							add_core_of = RUS
+							set_demilitarized_zone = yes 
+						}
+					}
+
+				}
+
+				### Российская Республика
+				1054 = { 
+					transfer_state_to = RUS 
+					add_core_of = RUS
+					set_demilitarized_zone = no
+				}
+				565 = { 
+					transfer_state_to = RUS 
+					add_core_of = RUS
+					set_demilitarized_zone = no
+				}
+				561 = { 
+					transfer_state_to = RUS
+					add_core_of = RUS
+					set_demilitarized_zone = no
+				}
+
+				### Расширение анархии
+				877 = { transfer_state_to = SAN }
+				876 = { transfer_state_to = SAN }
+				878 = { 
+					transfer_state_to = SAN 
+					add_core_of = ESR
+				}
+				516 = { 
+					transfer_state_to = SAN 
+					add_core_of = ESR
+				}
+
+				### Восточно-Сибирская Республика
+				575 = { 
+					transfer_state_to = ESR
+					add_core_of = ESR
+				}
+				576 = {
+					transfer_state_to = ESR
+					add_core_of = ESR
+				}
+				566 = {
+					transfer_state_to = ESR
+					add_core_of = ESR
+				}
+				567 = {
+					transfer_state_to = ESR
+					add_core_of = ESR
+				}
+				568 = {
+					transfer_state_to = ESR
+					add_core_of = ESR
+				}
+			}
+
+		}
+	}
+}

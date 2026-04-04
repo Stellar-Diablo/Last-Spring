@@ -1,0 +1,102 @@
+###  ###   #   ###  #   #   #   #   #  ##    #   # #   #   #   ##
+#     #   # #  #    #  ##  # #  #  ##    #  # #  # #   #  ##  # #
+#     #   ###  ###  # # #  # #  # # #  ##   ###  # #   # # #   ##
+#     #   # #  # #  ##  #  # #  ##  #    #  # #  # #   ##  #  # #
+###   #   # #  ###  #   #  # #  #   #  ##   # #  ####  #   #  # #
+                                                    #
+SOV_dissolution = {
+
+###Литва##########################################
+	SOV_lithuania = {
+
+		cost = 100
+		fire_only_once = yes
+
+		allowed = {
+			original_tag = SOV
+		}
+
+		available = {
+			has_completed_focus = SOV_lithuania
+		}
+
+		complete_effect = {
+			set_country_flag = lithuania
+			set_country_flag = lithuania_show
+		}
+
+	}
+
+	SOV_lithuania_on = {
+		
+		visible = {
+			NOT ={
+			has_country_flag = lithuania
+			}
+			has_country_flag = lithuania_show
+		}
+
+		complete_effect = { 
+			set_country_flag = lithuania
+		}
+
+	}
+
+	SOV_lithuania_off = {
+
+		visible = {
+			has_country_flag = lithuania
+			has_country_flag = lithuania_show
+		}
+
+		complete_effect = {
+			clr_country_flag = lithuania
+		}
+
+	}
+
+	SOV_lithuania_mil = {
+
+		cost = 10
+		days_re_enable = 180
+
+		visible = {
+			has_country_flag = lithuania
+			LIT = {
+				exists = no
+			}
+		}
+
+		available = {
+			check_variable = { 
+				var = lithuania_timer 
+				value = 20
+				compare = greater_than_or_equals
+			}
+		}
+		
+		complete_effect = {
+			add_stability = -0.1
+		}
+
+	}
+
+	SOV_end = {
+
+		cost = 100
+		fire_only_once = yes
+		ai_will_do = { factor = 0 }
+
+		complete_effect = {
+			set_politics = {
+				ruling_party = democratic
+				elections_allowed = no
+			}
+			add_stability = -0.5
+		}
+
+
+
+	}
+
+}

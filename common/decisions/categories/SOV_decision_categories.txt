@@ -1,0 +1,11 @@
+SOV_dissolution = {
+
+	allowed = {
+		original_tag = SOV
+	}
+
+	visible = {
+		has_completed_focus = SOV_countries_stabilization
+	}
+
+}

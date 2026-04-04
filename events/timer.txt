@@ -1,0 +1,104 @@
+add_namespace = timer
+
+country_event = {
+    id = timer.1
+    hidden = yes
+
+    trigger = {
+        OR = {
+            original_tag = SOV
+            original_tag = SIB
+        }    
+    }
+
+###Литва
+    immediate = {
+        
+        if = {
+            limit = {
+                divisions_in_state = { 
+                    state = 784 
+                    size > 1 
+                }
+            }
+            add_to_variable = { 
+                var = lithuania_timer value = 1 
+            }
+        }
+
+        else = {
+            set_variable = { 
+                var = lithuania_timer value = 0 
+            }
+        }
+
+    }
+
+###Эстония
+    immediate = {
+        
+        if = {
+            limit = { 
+                divisions_in_state = {
+                    size > 1
+                    state = 812
+                }
+            }
+            add_to_variable = {
+                var = estonia_timer value = 1
+            }
+        }
+
+        else = {
+            set_variable = {
+                var = estonia_timer value = 0
+            }
+        }
+
+    }
+###Латвия
+    immediate = {
+        
+        if = {
+            limit = { 
+                divisions_in_state = {
+                    size > 1
+                    state = 808
+                }
+            }
+            add_to_variable = {
+                var = latvia_timer value = 1
+            }
+        }
+
+        else = {
+            set_variable = {
+                var = latvia_timer value = 0
+            }
+        }
+
+    }
+
+###Сибирь
+#    immediate = {
+#        
+#        if = {
+#
+#            limit = { 
+#                SIB = { 
+#                    exists = yes 
+#                    is_subject = no
+#                    NOT = {
+#                        has_cosmetic_tag = SIB_west_siberian_republic
+#                    }
+#                } 
+#                
+#            }
+#
+#            add_to_variable = { var = siberia_collapse value = 0.2 }
+#
+#        }
+#
+#    }
+#
+#}

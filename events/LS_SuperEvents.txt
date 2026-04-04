@@ -1,0 +1,44 @@
+add_namespace = superevent
+
+###Настройки###
+country_event = {
+	id = superevent.1
+	title = superevent.1.t
+	desc = superevent.1.d
+
+	is_triggered_only = yes
+
+	option = { # переключить звук
+		name = superevent.1.a
+
+		if = {
+			limit = { 
+				has_country_flag = superevent_sound
+			}
+			clr_country_flag = superevent_sound
+		}
+		else = {
+			set_country_flag = superevent_sound
+		}
+	}
+
+	option = { # переключить суперивенты
+		name = superevent.1.b
+
+		if = {
+			limit = { 
+				has_country_flag = superevent
+			}
+			clr_country_flag = superevent
+		}
+		else = {
+			set_country_flag = superevent
+		}
+	}
+
+	option = { # выход
+		name = superevent.1.c
+		
+	}
+
+}
