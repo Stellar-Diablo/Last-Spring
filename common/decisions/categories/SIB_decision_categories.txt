@@ -7,7 +7,12 @@ SIB_collapse = {
 
 	visible = {
 		original_tag = SIB
+		OR = {
+			has_completed_focus = SIB_reforms
+			has_completed_focus = SIB_conservatism
+		}
 		NOT = { has_cosmetic_tag = SIB_west_siberian_republic }
 	}
 
+	visible_when_empty = yes
 }

@@ -976,7 +976,7 @@ debug_decisions = {
 		}
 	}
 
-	LS_debug_end_ussr = {
+	LS_end_ussr = {
 		allowed = {
 			is_ai = no
 		}
@@ -987,19 +987,28 @@ debug_decisions = {
 			has_global_flag = show_debug_decisions_flag
 		}
 		
-		complete_effect = {
-
-			end_puppet = AFG
+		complete_effect = {	
+			# Афганистан
+			SOV = { end_puppet = AFG }
 			AFG = { leave_faction = yes }
-
-			release = UKR
+			# Украина
+			every_state = {
+				limit = { is_core_of = UKR }
+				transfer_state_to = UKR
+			}
 			78 = { transfer_state_to = UKR }
 			137 = { transfer_state_to = UKR }
 			218 = { transfer_state_to = UKR }
 			234 = { transfer_state_to = UKR }
 			240 = { transfer_state_to = UKR }
-
-			release = KAZ
+			728 = { set_demilitarized_zone = yes }
+			1057 = { transfer_state_to = UKR }
+			1063 = { transfer_state_to = UKR }
+			# Казахстан
+			every_state = {
+				limit = { is_core_of = KAZ }
+				transfer_state_to = KAZ
+			}
 			407 = { transfer_state_to = SOV }
 			406 = { transfer_state_to = SOV }
 			587 = { 
@@ -1010,20 +1019,55 @@ debug_decisions = {
 				transfer_state_to = SOV 
 				set_demilitarized_zone = yes
 			}
-			# 583 = { transfer_state_to = SOV }
-			# 590 = { transfer_state_to = SOV }
-			# 882 = { transfer_state_to = SOV }
-			# 588 = { transfer_state_to = SOV }
 			KAZ = {
 				start_civil_war = {
 					set_cosmetic_tag = KAZ_soviet
 					ideology = war_communism
-					states = { 590 583 588 882 }
+					states = { 590 583 882 }
 					size = 0.2
+					SOV = {
+						set_autonomy = {
+							target = PREV
+							autonomy_state = autonomy_puppet
+						}
+					}
+					set_autonomy = {
+						target = SEM
+						autonomy_state = autonomy_dominion
+					}
+					declare_war_on = {
+						target = KAZ
+						type = civil_war
+					}
+					set_politics = {
+						ruling_party = war_communism
+					}
+					add_popularity = {
+						ideology = war_communism
+						popularity = 100
+					}
 				}
 			}
-			
-			release = UZB	
+			588 = { transfer_state_to = SEM }
+			1053 = { transfer_state_to = SEM }
+			SEM = {
+				declare_war_on = {
+					target = KAZ
+					type = independence_wargoal
+				}
+				set_politics = {
+					ruling_party = war_communism
+				}
+				add_popularity = {
+					ideology = war_communism
+					popularity = 100
+				}
+			}
+			# Узбекистан
+			every_state = {
+				limit = { is_core_of = UZB }
+				transfer_state_to = UZB
+			}
 			823 = { 
 				transfer_state_to = SOV 
 				set_demilitarized_zone = yes
@@ -1153,12 +1197,16 @@ debug_decisions = {
 			875 = { transfer_state_to = FER }
 
 			###Камчатка
-			637 = { transfer_state_to = KAM }
+			637 = { 
+				transfer_state_to = KAM 
+				add_core_of = FER
+			}
 
 			###Анархия
 			644 = { 
 				transfer_state_to = SAN 
 				add_core_of = FER
+				set_demilitarized_zone = yes
 			}
 
 			###Оккупации
@@ -1217,20 +1265,54 @@ debug_decisions = {
 				add_core_of = FER
 				add_core_of = KAM
 			}
-
-			release = YAK
-			release = BYA
-			release = EST
-			release = LIT
-			release = LAT
-			release = KYR
-			release = TAJ
-			release = KAR
-			release = SOA
-			release = ABK
-			release = GEO
-			release = ARM
-			release = AZR
+			# Якутия
+			every_state = {
+				limit = { is_core_of = YAK }
+				transfer_state_to = YAK
+			}
+			# Бурятия
+			564 = { transfer_state_to = BYA }
+			# Эстония
+			every_state = {
+				limit = { is_core_of = EST }
+				transfer_state_to = EST
+			}
+			# Литва
+			every_state = {
+				limit = { is_core_of = LIT }
+				transfer_state_to = LIT
+			}
+			# Латвия
+			every_state = {
+				limit = { is_core_of = LAT }
+				transfer_state_to = LAT
+			}
+			# Киргизия
+			732 = { transfer_state_to = KYR }
+			# Таджикистан
+			742 = { transfer_state_to = TAJ }
+			# Карелия
+			every_state = {
+				limit = { is_core_of = KAR }
+				transfer_state_to = KAR
+			}
+			# Южная Осетия
+			1049 = { transfer_state_to = SOA }
+			# Абхазия
+			826 = { transfer_state_to = ABK }
+			# Грузия
+			231 = { transfer_state_to = GEO }
+			# Армения
+			230 = { transfer_state_to = ARM }
+			# Нагорный Карабах
+			1069 = { transfer_state_to = RNK }
+			1070 = {
+				transfer_state_to = RNK
+				set_demilitarized_zone = yes
+			}
+			# Азейрбайджан
+			229 = { transfer_state_to = AZR }
+			1048 = { transfer_state_to = AZR }
 
 			MON = {
 				leave_faction = yes
@@ -1252,11 +1334,14 @@ debug_decisions = {
 				annex_country = {
 					target = DDR
 				}
+				set_capital = {
+					state = 64
+				}
 			}
 		}
 	}
 
-	LS_debug_end_siberia = {
+	LS_end_siberia = {
 		allowed = {
 			is_ai = no
 		}
@@ -1352,15 +1437,23 @@ debug_decisions = {
 			}
 
 			### Расширение анархии
-			877 = { transfer_state_to = SAN }
-			876 = { transfer_state_to = SAN }
+			877 = { 
+				transfer_state_to = SAN 
+				set_demilitarized_zone = yes
+			}
+			876 = { 
+				transfer_state_to = SAN 
+				set_demilitarized_zone = yes
+			}
 			878 = { 
 				transfer_state_to = SAN 
 				add_core_of = ESR
+				set_demilitarized_zone = yes
 			}
 			516 = { 
 				transfer_state_to = SAN 
 				add_core_of = ESR
+				set_demilitarized_zone = yes
 			}
 
 			### Восточно-Сибирская Республика
@@ -1389,7 +1482,7 @@ debug_decisions = {
 
 	}
 
-	LS_debug_USSR_dissolution = {
+	LS_USSR_dissolution = {
 		allowed = {
 			is_ai = no
 		}
@@ -1407,11 +1500,11 @@ debug_decisions = {
 					ruling_party = democratic
 					elections_allowed = no
 				}
-				set_cosmetic_tag = SOV_dissolve
+				set_cosmetic_tag = SOV_dissolve # Почему-то через несколько дней после выдачи, цвет обратно меняется на стандартный. Притом если после этого опять выдать этот cosmetic_tag, то цвет остаётся 💔🥀
 
 				set_political_party = {
 					ideology = democratic
-					popularity = 38
+					popularity = 40
 				}
 
 				set_political_party = {
@@ -1431,12 +1524,12 @@ debug_decisions = {
 
 				set_political_party = {
 					ideology = reformist_communism
-					popularity = 15
+					popularity = 12
 				}
 
 				set_political_party = {
 					ideology = neutrality
-					popularity = 5
+					popularity = 3
 				}
 
 				set_political_party = {
@@ -1446,11 +1539,18 @@ debug_decisions = {
 
 				set_political_party = {
 					ideology = communism
-					popularity = 0
+					popularity = 3
 				}
 
 			}
 			hidden_effect = {
+				every_state = {
+					limit = { 
+						is_core_of = SOV
+						NOT = { is_owned_by = SOV }
+					}
+					remove_core_of = SOV
+				}
 
 				217 = { set_state_name = SOV_Volgograd }
 				set_province_name = {
@@ -1510,31 +1610,85 @@ debug_decisions = {
 					name = SOV_Samara
 				}
 			}
-			
-			release = EST
-			release = LAT
-			release = LIT
-			release = BLR
-			release = UKR
-			137 = {
+
+			# Афганистан
+			SOV = { end_puppet = AFG }
+			AFG = { leave_faction = yes }
+			# Эстония
+			every_state = {
+				limit = { is_core_of = EST }
+				transfer_state_to = EST
+			}
+			# Литва
+			every_state = {
+				limit = { is_core_of = LIT }
+				transfer_state_to = LIT
+			}
+			# Латвия
+			every_state = {
+				limit = { is_core_of = LAT }
+				transfer_state_to = LAT
+			}
+			# Беларусь
+			every_state = {
+				limit = { is_core_of = BLR }
+				transfer_state_to = BLR
+			}
+			# Украина
+			every_state = {
+				limit = { is_core_of = UKR }
 				transfer_state_to = UKR
 			}
-			release = MOL
-			release = GEO
+			137 = { transfer_state_to = UKR }
+			1057 = { transfer_state_to = UKR }
+			# Молдова
+			78 = { transfer_state_to = MOL }
+			1063 = {
+				transfer_state_to = MOL
+				set_demilitarized_zone = yes
+				add_core_of = TRN
+			}
+			# Киргизия
+			732 = { transfer_state_to = KYR }
+			# Таджикистан
+			742 = { transfer_state_to = TAJ }
+			# Грузия
+			231 = { transfer_state_to = GEO }
 			826 = {
+				transfer_state_to = GEO
 				set_demilitarized_zone = yes
 			}
 			1049 = {
+				transfer_state_to = GEO
 				set_demilitarized_zone = yes
 			}
-			release = AZR
-			release = ARM
-			release = KAZ
-			release = UZB
-			release = KYR
-			release = TAJ
-			release = TMS
+			# Армения
+			230 = { transfer_state_to = ARM }
+			# Нагорный Карабах
+			1069 = { transfer_state_to = RNK }
+			1070 = {
+				transfer_state_to = RNK
+				set_demilitarized_zone = yes
+			}
+			# Азейрбайджан
+			229 = { transfer_state_to = AZR }
+			1048 = { transfer_state_to = AZR }
 
+
+			# Казахстан
+			every_state = {
+				limit = { is_core_of = KAZ }
+				transfer_state_to = KAZ
+			}
+			# Узбекистан
+			every_state = {
+				limit = { is_core_of = UZB }
+				transfer_state_to = UZB
+			}
+			# Туркменистан
+			832 = { transfer_state_to = TMS }
+			584 = { transfer_state_to = TMS }
+			
 			MON = {
 				leave_faction = yes
 			}
@@ -1561,9 +1715,227 @@ debug_decisions = {
 				annex_country = {
 					target = DDR
 				}
+				set_capital = {
+					state = 64
+				}
 			}
 
 			}
+		}
+	}
+
+	LS_ukraine_end = {
+		allowed = {
+			is_ai = no
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+			has_global_flag = show_debug_decisions_flag
+		}
+
+		complete_effect = {
+			240 = { 
+				transfer_state_to = SOV 
+				set_demilitarized_zone = yes
+			}
+			#Донбасс
+			227 = { 
+				transfer_state_to = DBS 
+				add_core_of = DBS
+			}
+			228 = { 
+				transfer_state_to = DBS 
+				add_core_of = DBS
+			}
+			200 = { 
+				transfer_state_to = DBS 
+				set_demilitarized_zone = yes
+			}
+			196 = { 
+				transfer_state_to = DBS 
+				set_demilitarized_zone = yes
+			}
+			#Кубань
+			234 = { transfer_state_to = KUB }
+			KUB = {
+				set_politics = {
+					ruling_party = democratic
+				}
+			}
+			#Дон
+			218 = { transfer_state_to = DON }
+			DON = {
+				set_politics = {
+					ruling_party = democratic
+				}
+			}
+			#Крым
+			137 = { transfer_state_to = CRI }
+			1057 = { set_demilitarized_zone = yes }
+			78 = { transfer_state_to = MOL }
+
+		###Украинская гражданка
+			73 = { 
+				transfer_state_to = CRP
+				set_demilitarized_zone = yes 
+			}
+			#Коммунисты
+			create_dynamic_country = {
+				original_tag = UKR
+				set_politics = {
+					ruling_party = war_communism
+				}
+				set_political_party = {
+					ideology = war_communism
+					popularity = 100
+				}
+				set_cosmetic_tag = UKR_communsit
+
+				192 = {
+					set_demilitarized_zone = yes
+				}
+				transfer_state = 221
+				transfer_state = 192
+				transfer_state = 834
+				transfer_state = 766
+				transfer_state = 1063
+				1063 = { set_demilitarized_zone = yes }
+			}
+			#Фашисты
+			create_dynamic_country = {
+				original_tag = UKR
+				set_politics = {
+					ruling_party = fascism
+				}
+				set_political_party = {
+					ideology = fascism
+					popularity = 100
+				}
+				set_cosmetic_tag = UKR_fascist
+
+				transfer_state = 91
+				transfer_state = 89
+				transfer_state = 80
+			}
+
+		}
+	}
+
+	LS_end_yugoslavia = {
+		allowed = {
+			is_ai = no
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+			has_global_flag = show_debug_decisions_flag
+		}
+
+		complete_effect = { # Заметил, что через release выделаются только страны в owned_state, решил реализовать это через every_state
+			# Сербия
+			every_state = {
+				limit = { is_core_of = SER }
+				transfer_state_to = SER
+			}
+			# Босния
+			every_state = {
+				limit = { is_core_of = BOS }
+				transfer_state_to = BOS
+			}
+			# Республика Сербская
+			every_state = {
+				limit = { is_core_of = SRP }
+				transfer_state_to = SRP
+			}
+			# Герцег-Босна
+			970 = {
+				transfer_state_to = CRB
+				add_core_of = CRB # Сомнительно
+			}
+			# Хорватия
+			every_state = {
+				limit = { is_core_of = CRO }
+				transfer_state_to = CRO
+			}
+			# Сербская Краина
+			1066 = {
+				transfer_state_to = SRB
+				add_core_of = SRB
+			}
+			1067 = {
+				transfer_state_to = SRB
+				add_core_of = SRB
+			}
+			# Словения
+			every_state = {
+				limit = { is_core_of = SLV }
+				transfer_state_to = SLV
+			}
+			# Македония
+			every_state = {
+				limit = { is_core_of = MAC }
+				transfer_state_to = MAC
+			}
+			# Косово
+			every_state = {
+				limit = { is_core_of = KOS }
+				transfer_state_to = KOS
+			}
+			# Черногория
+			every_state = {
+				limit = { is_core_of = MNT }
+				transfer_state_to = MNT
+			}
+
+		}
+	}
+
+	LS_end_yugoslavia_2006 = {
+		allowed = {
+			is_ai = no
+		}
+
+		visible = {
+			is_ai = no
+			is_debug = yes
+			has_global_flag = show_debug_decisions_flag
+		}
+
+		complete_effect = { # Заметил, что через release выделаются только страны в owned_state, решил реализовать это через every_state
+			# Сербия
+			every_state = {
+				limit = { is_core_of = SER }
+				transfer_state_to = SER
+			}
+			# Босния
+			every_state = {
+				limit = { is_core_of = BOS }
+				transfer_state_to = BOS
+			}
+			# Хорватия
+			every_state = {
+				limit = { is_core_of = CRO }
+				transfer_state_to = CRO
+			}
+			# Словения
+			every_state = {
+				limit = { is_core_of = SLV }
+				transfer_state_to = SLV
+			}
+			# Македония
+			every_state = {
+				limit = { is_core_of = MAC }
+				transfer_state_to = MAC
+			}
+			# Черногория
+			every_state = {
+				limit = { is_core_of = MNT }
+				transfer_state_to = MNT
+			}
+
 		}
 	}
 

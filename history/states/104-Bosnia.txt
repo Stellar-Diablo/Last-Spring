@@ -18,12 +18,6 @@ state={
 		victory_points = {
 			11899 5 
 		}
-		victory_points = {
-			6983 3
-		}
-		victory_points = {
-			11574 2
-		}
 
 		buildings = {
 			infrastructure = 3
@@ -35,7 +29,7 @@ state={
 	}
 
 	provinces={
-		606 982 3985 6614 6619 6799 6957 6983 9586 9588 9591 9922 11572 11574 11741 11872 11899 
+		6799 9586 9922 11572 11872 11899
 	}
 
 	local_supplies=7.0 

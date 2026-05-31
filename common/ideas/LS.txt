@@ -1,0 +1,88 @@
+ideas = {
+	
+	country = {
+
+		SOV_сommunist_influence = {
+
+			removal_cost = -1
+
+			allowed = {
+
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				communism_drift = 0.10
+			}
+
+		}
+
+		SOV_war_сommunist_influence = {
+
+			removal_cost = -1
+
+			allowed = {
+
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				war_communism_drift = 0.10
+			}
+
+		}
+
+		SOV_orthodox_communism_influence = {
+
+			removal_cost = -1
+
+			allowed = {
+
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				orthodox_communism = 0.10
+			}
+
+		}
+
+		SOV_reformist_communism_influence = {
+
+			removal_cost = -1
+
+			allowed = {
+
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			modifier = {
+				reformist_communism_drift = 0.10
+			}
+
+		}
+
+		UN_do_something = {
+
+			modifier = {
+				stability_factor = 0.01
+				consumer_goods_factor = -0.05
+			}
+
+		}
+
+	}
+
+}

@@ -41,3 +41,229 @@ country_event = {
 		}
 	}
 }
+
+country_event = {
+	id = USSR.3
+	title = USSR.3.t
+	desc = USSR.3.d
+
+	trigger = {
+		original_tag = SOV
+		country_exists = DON
+	}
+
+	option = {
+		name = USSR.3.a
+		diplomatic_relation = {
+			country = DON
+			relation = non_aggression_pact
+		}
+		diplomatic_relation = {
+			country = KUB
+			relation = non_aggression_pact
+		}
+	}
+
+	option = {
+		name = USSR.3.b
+
+		SOV = {
+			give_guarantee = DON
+			give_guarantee = KUB
+		}
+
+		###Дон### Надеюсь что я когда-нибудь найду более просто способ это реализовать
+		hidden_effect = {
+			if = {
+				limit = { SOV = { has_government = communism } }
+				DON = {
+					add_ideas = SOV_сommunist_influence
+					add_popularity = {
+						ideology = communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = war_communism } }
+				DON = {
+					add_ideas = SOV_war_сommunist_influence
+					add_popularity = {
+						ideology = war_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = orthodox_communism } }
+				DON = {
+					add_ideas = SOV_orthodox_communism_influence
+					add_popularity = {
+						ideology = orthodox_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = reformist_communism } }
+				DON = {
+					add_ideas = SOV_reformist_communism_influence
+					add_popularity = {
+						ideology = reformist_communism
+						popularity = 10
+					}
+				}
+			}
+			
+			###Кубань###
+			if = {
+				limit = { SOV = { has_government = communism } }
+				KUB = {
+					add_ideas = SOV_сommunist_influence
+					add_popularity = {
+						ideology = communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = war_communism } }
+				KUB = {
+					add_ideas = SOV_war_сommunist_influence
+					add_popularity = {
+						ideology = war_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = orthodox_communism } }
+				KUB = {
+					add_ideas = SOV_orthodox_communism_influence
+					add_popularity = {
+						ideology = orthodox_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = reformist_communism } }
+				KUB = {
+					add_ideas = SOV_reformist_communism_influence
+					add_popularity = {
+						ideology = reformist_communism
+						popularity = 10
+					}
+				}
+			}
+
+		}
+
+	}
+
+	option = {
+		name = USSR.3.c
+
+		create_wargoal = {
+			target = DON
+			type = annex_everything
+		}
+		create_wargoal = {
+			target = KUB
+			type = annex_everything
+		}
+	}
+
+}
+
+country_event = {
+	id = USSR.4
+	title = USSR.4.t
+	desc = USSR.4.d
+
+	trigger = {
+		original_tag = SOV
+		country_exists = CRI
+		OR = {
+			NOT = { country_exists = KUB }
+			KUB = { is_subject_of = SOV }
+		}
+	}
+
+	option = {
+		name = USSR.4.a
+
+		diplomatic_relation = {
+			country = CRI
+			relation = non_aggression_pact
+		}
+
+	}
+
+	option = {
+		name = USSR.4.b
+
+		hidden_effect = {
+			if = {
+				limit = { SOV = { has_government = communism } }
+				CRI = {
+					add_ideas = SOV_сommunist_influence
+					add_popularity = {
+						ideology = communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = war_communism } }
+				CRI = {
+					add_ideas = SOV_war_сommunist_influence
+					add_popularity = {
+						ideology = war_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = orthodox_communism } }
+				CRI = {
+					add_ideas = SOV_orthodox_communism_influence
+					add_popularity = {
+						ideology = orthodox_communism
+						popularity = 10
+					}
+				}
+			}
+
+			if = {
+				limit = { SOV = { has_government = reformist_communism } }
+				CRI = {
+					add_ideas = SOV_reformist_communism_influence
+					add_popularity = {
+						ideology = reformist_communism
+						popularity = 10
+					}
+				}
+			}
+		}
+
+	}
+
+	option = {
+		name = USSR.3.c
+
+		create_wargoal = {
+			target = CRI
+			type = annex_everything
+		}
+	}
+
+}

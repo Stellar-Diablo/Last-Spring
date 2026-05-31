@@ -1,0 +1,39 @@
+superevents = {
+
+	superevents_off = {
+		complete_effect = {
+			set_country_flag = superevent_decision
+		}
+	}
+
+	superevent_on = {
+		visible = { has_country_flag = superevent_off }
+		complete_effect = {
+			clr_country_flag = superevent_off
+			clr_country_flag = superevent_sound_off
+		}
+	}
+
+	superevent_off = {
+		visible = { NOT = { has_country_flag = superevent_off } }
+		complete_effect = {
+			set_country_flag = superevent_off
+			set_country_flag = superevent_sound_off
+		}
+	}
+
+	superevent_sound_on = {
+		visible = { has_country_flag = superevent_sound_off }
+		complete_effect = {
+			clr_country_flag = superevent_sound_off
+		}
+	}
+
+	superevent_sound_off = {
+		visible = { NOT = { has_country_flag = superevent_sound_off } }
+		complete_effect = {
+			set_country_flag = superevent_sound_off
+		}
+	}
+
+}

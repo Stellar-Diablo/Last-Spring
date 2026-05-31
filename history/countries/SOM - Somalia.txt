@@ -1,0 +1,19 @@
+﻿capital = 559
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+}
+
+set_convoys = 10
+
+
+set_politics = {
+	ruling_party = orthodox_communism
+	last_election = "1982.1.1"
+	election_frequency = 48
+	elections_allowed = no
+}
+set_popularities = {
+	orthodox_communism = 100
+}

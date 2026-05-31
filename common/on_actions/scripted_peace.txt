@@ -1,0 +1,63 @@
+on_actions = {
+
+    on_capitulation_immediate = {
+        effect = {
+            
+            if = {
+                limit = {
+                    FROM = { tag = RUS } 
+                    ROOT = { tag = SIB } 
+                }
+                
+                set_global_flag = RUS_SIB_scripted_peace
+                
+                RUS = { country_event = { id = scripted_peace.1 days = 1 } }
+            }
+
+            if = {
+                limit = {
+                    FROM = { tag = RUS } 
+                    ROOT = { tag = ESR } 
+                }
+                
+                set_global_flag = RUS_ESR_scripted_peace
+                
+                RUS = { country_event = { id = scripted_peace.2 days = 1 } }
+            }
+
+            if = {
+                limit = {
+                    FROM = { tag = SIB } 
+                    ROOT = { tag = RUS } 
+                }
+                
+                set_global_flag = SIB_RUS_scripted_peace
+                
+                SIB = { country_event = { id = scripted_peace.3 days = 1 } }
+            }
+
+            if = {
+                limit = {
+                    FROM = { tag = ESR } 
+                    ROOT = { tag = RUS } 
+                }
+                
+                set_global_flag = ESR_RUS_scripted_peace
+                
+                ESR = { country_event = { id = scripted_peace.4 days = 1 } }
+            }
+
+            if = {
+                limit = {
+                    FROM = { tag = USA } 
+                    ROOT = { tag = SOV } 
+                }
+                
+                set_global_flag = USA_SOV_scripted_peace
+                
+                USA = { country_event = { id = scripted_peace.5 days = 1 } }
+            }
+
+        }
+    }
+}

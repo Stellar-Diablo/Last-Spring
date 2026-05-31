@@ -27,3 +27,255 @@ country_event = {
 	}
 
 }
+
+country_event = {
+	id = Siberia.2
+
+	title = {
+		text = Siberia.2.t.a
+		trigger = {
+			has_global_flag = sakha_yes_no
+		}
+	}
+	desc = {
+		text = Siberia.2.d.a
+		trigger = {
+			has_global_flag = sakha_yes_no
+		}
+	}
+	
+	title = {
+		text = Siberia.2.t.b
+		trigger = {
+			has_global_flag = sakha_no
+		}
+	}
+	desc = {
+		text = Siberia.2.d.b
+		trigger = {
+			has_global_flag = sakha_no
+		}
+	}
+
+	title = {
+		text = Siberia.2.t.c
+	}
+	desc = {
+		text = Siberia.2.d.c
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = Siberia.2.a
+		trigger = {
+			has_global_flag = sakha_yes
+		}
+		annex_country = {
+			target = YAK
+		}
+		hidden_effect = {
+			876 = { add_core_of = SIB }
+			877 = { add_core_of = SIB }
+			574 = { add_core_of = SIB }
+			1054 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			565 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			561 = {
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			563 = {
+				set_demilitarized_zone = yes 
+				add_core_of = SIB
+			}
+		}
+	}
+
+	option = {
+		name = Siberia.2.b
+		trigger = {
+			has_global_flag = sakha_yes_no
+		}
+		puppet = {
+			target = YAK
+		}
+		hidden_effect = {
+			1054 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			565 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			561 = {
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			563 = {
+				set_demilitarized_zone = yes 
+				add_core_of = SIB
+			}
+		}
+	}
+
+	option = {
+		name = Siberia.2.c
+		trigger = {
+			OR = {
+				has_global_flag = sakha_yes_no
+				has_global_flag = sakha_no
+			}
+		}
+		create_wargoal = {
+			target = YAK
+			type = annex_everything
+		}
+	}
+
+	option = {
+		name = Siberia.2.d
+		trigger = {
+			OR = {
+				has_global_flag = sakha_yes_no
+				has_global_flag = sakha_no
+			}
+		}
+		declare_war_on = {
+			target = YAK
+			type = annex_everything
+		}
+	}
+
+}
+
+country_event = {
+	id = Siberia.3
+
+	title = {
+		text = Siberia.3.t.a
+		trigger = {
+			has_global_flag = buryatia_yes_no
+		}
+	}
+	desc = {
+		text = Siberia.3.d.a
+		trigger = {
+			has_global_flag = buryatia_yes_no
+		}
+	}
+	
+	title = {
+		text = Siberia.3.t.b
+		trigger = {
+			has_global_flag = buryatia_no
+		}
+	}
+	desc = {
+		text = Siberia.3.d.b
+		trigger = {
+			has_global_flag = buryatia_no
+		}
+	}
+
+	title = {
+		text = Siberia.3.t.c
+	}
+	desc = {
+		text = Siberia.3.d.c
+	}
+	
+	fire_only_once = yes
+
+	option = {
+		name = Siberia.3.a
+		trigger = {
+			has_global_flag = buryatia_yes
+		}
+		annex_country = {
+			target = BYA
+		}
+		hidden_effect = {
+			564 = { add_core_of = SIB }
+			1054 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			565 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			561 = {
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			563 = {
+				set_demilitarized_zone = yes 
+				add_core_of = SIB
+			}
+		}
+	}
+
+	option = {
+		name = Siberia.3.b
+		trigger = {
+			has_global_flag = buryatia_yes_no
+		}
+		puppet = {
+			target = BYA
+		}
+		hidden_effect = {
+			1054 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			565 = { 
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			561 = {
+				set_demilitarized_zone = no 
+				add_core_of = SIB
+			}
+			563 = {
+				set_demilitarized_zone = yes 
+				add_core_of = SIB
+			}
+		}
+	}
+
+	option = {
+		name = Siberia.3.c
+		trigger = {
+			OR = {
+				has_global_flag = buryatia_yes_no
+				has_global_flag = buryatia_no
+			}
+		}
+		create_wargoal = {
+			target = BYA
+			type = annex_everything
+		}
+	}
+
+	option = {
+		name = Siberia.3.d
+		trigger = {
+			OR = {
+				has_global_flag = sakha_yes_no
+				has_global_flag = sakha_no
+			}
+		}
+		declare_war_on = {
+			target = BYA
+			type = annex_everything
+		}
+	}
+
+}

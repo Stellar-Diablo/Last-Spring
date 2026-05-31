@@ -16,7 +16,7 @@ state = {
 		add_core_of = DDR
 
 		victory_points = {
-			6469 10 # Essen
+			6469 9 # Essen
 		}
 
 		victory_points = {
@@ -27,9 +27,9 @@ state = {
 		#	3444 5 # Düsseldorf
 		#}
 
-		#victory_points = {
-		#	3547 1 # Bonn
-		#}
+		victory_points = {
+			3547 10 # Bonn
+		}
 
 		buildings = {
 			infrastructure = 4

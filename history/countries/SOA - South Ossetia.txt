@@ -1,6 +1,6 @@
 capital = 1049
 
-#oob = "SOA_1936"
+#oob = "SOA_1982"
 
 set_research_slots = 3
 

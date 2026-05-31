@@ -1,0 +1,12 @@
+music = {
+	song = "Apotheosis_of_War"
+	chance = {
+		factor = 0
+	}
+}
+music = {
+	song = "Anthem_of_the_Ussr"
+	chance = {
+		factor = 0
+	}
+}

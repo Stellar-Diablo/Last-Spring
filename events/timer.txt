@@ -8,6 +8,7 @@ country_event = {
         OR = {
             original_tag = SOV
             original_tag = SIB
+            original_tag = UKR
         }    
     }
 
@@ -78,27 +79,4 @@ country_event = {
         }
 
     }
-
-###Сибирь
-#    immediate = {
-#        
-#        if = {
-#
-#            limit = { 
-#                SIB = { 
-#                    exists = yes 
-#                    is_subject = no
-#                    NOT = {
-#                        has_cosmetic_tag = SIB_west_siberian_republic
-#                    }
-#                } 
-#                
-#            }
-#
-#            add_to_variable = { var = siberia_collapse value = 0.2 }
-#
-#        }
-#
-#    }
-#
-#}
+}

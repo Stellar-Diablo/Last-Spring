@@ -7,6 +7,7 @@ state={
 
 	history={
 		owner = MOR
+		add_claim_by = MOR
 		add_core_of = WES
 		buildings = {
 			infrastructure = 1
@@ -20,7 +21,7 @@ state={
 	}
 	
 	provinces={
-		4920 5012 7979 8038 8111 10875
+		5012 7979 8038 10875
 	}
 
 	local_supplies=0.0 

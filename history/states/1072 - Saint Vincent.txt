@@ -1,0 +1,23 @@
+state={
+	id = 1072
+	name = "STATE_1072"
+	manpower = 1
+	state_category = small_island
+
+	history={
+		add_core_of = SVG
+		owner = SVG
+		buildings = {
+			infrastructure = 1
+		}
+		victory_points = {
+			379 1
+		}
+	}
+	
+	provinces={
+		379
+	}
+
+	local_supplies=4.0 
+}

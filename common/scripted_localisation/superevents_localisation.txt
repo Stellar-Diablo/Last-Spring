@@ -1,0 +1,78 @@
+defined_text = {
+    name = get_super_event_title
+	
+    text = {
+        trigger = {
+            has_global_flag = nuke
+        }
+        localization_key = "superevent_nuke"
+    }
+
+    text = {
+        trigger = {
+            has_global_flag = USSR_end
+        }
+        localization_key = "superevent_USSR_end"
+    }
+
+    text = {
+        trigger = {
+            has_global_flag = USSR_dissolve
+        }
+        localization_key = "superevent_USSR_dissolve"
+    }
+
+}
+
+defined_text = {
+    name = get_super_event_remark
+    
+    text = {
+        trigger = {
+            has_global_flag = nuke
+        }
+        localization_key = "superevent_nuke_REMARK"
+    }
+
+    text = {
+        trigger = {
+            has_global_flag = USSR_end
+        }
+        localization_key = "superevent_USSR_end_REMARK"
+    }
+	
+    text = {
+        trigger = {
+            has_global_flag = USSR_dissolve
+        }
+        localization_key = "superevent_USSR_dissolve_REMARK"
+    }
+
+}
+
+
+defined_text = {
+    name = get_super_event_quote
+    
+    text = {
+        trigger = {
+            has_global_flag = nuke
+        }
+        localization_key = "superevent_nuke_QUOTE"
+    }
+
+    text = {
+        trigger = {
+            has_global_flag = USSR_end
+        }
+        localization_key = "superevent_USSR_end_QUOTE"
+    }
+
+    text = {
+        trigger = {
+            has_global_flag = USSR_dissolve
+        }
+        localization_key = "superevent_USSR_dissolve_QUOTE"
+    }
+	
+}

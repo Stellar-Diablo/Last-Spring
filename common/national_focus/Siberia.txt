@@ -1,0 +1,301 @@
+focus_tree = {
+
+	id = Siberia
+	
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = SIB
+		}
+	}
+	default = no
+
+	focus = {
+		id = SIB_start_of_new_republic
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 0
+		y = 0
+		
+	}
+
+############################
+###                      ###
+### СИБИРСКАЯ РЕСПУБЛИКА ###
+###                      ###
+############################
+	focus = {
+		id = SIB_identity
+		icon = GFX_goal_unknown
+		cost = 10
+		x = -4
+		y = 1
+
+		relative_position_id = SIB_start_of_new_republic
+
+		prerequisite = {
+			focus = SIB_start_of_new_republic
+		}
+		offset = {
+			x = 4
+			y = 0
+			trigger = { #All commie branches hide except for Stalinist
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+				has_completed_focus = SIB_identity
+			}
+		}
+
+		allow_branch = { 
+			has_dlc = "No Step Back" 
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = { has_completed_focus = SIB_russian_republic }
+			}
+		}
+		mutually_exclusive = { focus = SIB_russian_republic }
+
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+
+
+	focus = {
+		id = SIB_yamal_question
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 3
+		y = 1
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_identity
+		}
+
+
+
+	}
+
+	focus = {
+		id = SIB_tuva_question
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 5
+		y = 1
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_identity
+		}
+
+	}
+
+	focus = {
+		id = SIB_sakha_question
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 3
+		y = 2
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_yamal_question
+		}
+		prerequisite = {
+			focus = SIB_tuva_question
+		}
+
+	}
+
+	focus = {
+		id = SIB_buryatia_question
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 5
+		y = 2
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_yamal_question
+		}
+		prerequisite = {
+			focus = SIB_tuva_question
+		}
+
+	}
+
+	focus = {
+		id = SIB_reforms
+		icon = GFX_goal_unknown
+		cost = 10
+		x = -1
+		y = 2
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_identity
+		}
+		mutually_exclusive = {
+			focus = SIB_conservatism
+		}
+
+	}
+
+	focus = {
+		id = SIB_conservatism
+		icon = GFX_goal_unknown
+		cost = 10
+		x = 1
+		y = 2
+
+		relative_position_id = SIB_identity
+
+		prerequisite = {
+			focus = SIB_identity
+		}
+		mutually_exclusive = {
+			focus = SIB_reforms
+		}
+
+	}
+
+#############################
+###                       ###
+### РОССИЙСКАЯ РЕСПУБЛИКА ###
+###                       ###
+#############################
+	focus = {
+		id = SIB_russian_republic
+		icon = GFX_goal_unknown
+		cost = 5
+		ai_will_do = {
+			factor = 1
+		}
+		x = 4
+		y = 1
+
+		relative_position_id = SIB_start_of_new_republic
+
+		prerequisite = {
+			focus = SIB_start_of_new_republic
+		}
+		mutually_exclusive = { focus = SIB_identity }
+
+		offset = {
+			x = -4
+			y = 0
+			trigger = { 
+				has_game_rule = {
+					rule = obsolete_focus_branches_visibility
+					option = HIDE
+				}
+				has_completed_focus = SIB_russian_republic
+			}
+		}
+
+		allow_branch = { 
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				NOT = { has_completed_focus = SIB_identity }
+			}
+		}
+
+		completion_reward = {
+
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = obsolete_focus_branches_visibility
+						option = HIDE
+					}
+				}
+				mark_focus_tree_layout_dirty = yes
+			}
+		}
+	}
+
+	focus = {
+		id = SIB_old_course
+		icon = GFX_goal_unknown
+		cost = 10
+
+		relative_position_id = SIB_russian_republic
+
+		prerequisite = {
+			focus = SIB_russian_republic
+		}
+		mutually_exclusive = {
+			focus = SIB_democracy
+		}
+		x = -1
+		y = 1
+
+	}
+
+	focus = {
+		id = SIB_democracy
+		icon = GFX_goal_unknown
+		cost = 10
+
+		relative_position_id = SIB_russian_republic
+
+		prerequisite = {
+			focus = SIB_russian_republic
+		}
+		mutually_exclusive = {
+			focus = SIB_old_course
+		}
+		x = 1
+		y = 1
+
+	}
+
+	focus = {
+		id = SIB_monarchy
+		icon = GFX_goal_unknown
+		cost = 10
+		x = -1
+		y = 2
+
+		relative_position_id = SIB_russian_republic
+
+		prerequisite = {
+			focus = SIB_old_course
+		}
+
+
+	}
+
+}

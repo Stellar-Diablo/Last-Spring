@@ -1,0 +1,9 @@
+music = {
+	name = "Apotheosis_of_War"
+	file = "Apotheosis_of_War.ogg"
+}
+
+music = {
+	name = "Anthem_of_the_Ussr"
+	file = "Anthem_of_the_Ussr.ogg"
+}

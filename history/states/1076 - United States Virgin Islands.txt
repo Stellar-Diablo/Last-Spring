@@ -1,0 +1,20 @@
+state={
+	id = 1076
+	name = "STATE_1076"
+	manpower = 1
+	state_category = tiny_island
+
+	history={
+		add_core_of = USA
+		owner = USA
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces={
+		4155
+	}
+
+	local_supplies=0.0 
+}

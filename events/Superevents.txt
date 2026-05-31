@@ -1,0 +1,73 @@
+add_namespace = superevent
+
+country_event = {
+	id = superevent.1
+	title = superevent.1.t
+	desc = superevent.1.d
+
+	is_triggered_only = no
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		has_global_flag = nuke # Бочка в затычке
+	}
+
+	option = {
+		name = superevent.1.a
+
+		set_global_flag = Super_Event_Visible
+		set_global_flag = nuke
+		play_song = "Apotheosis_of_War"
+
+	}
+
+}
+
+country_event = {
+	id = superevent.2
+	title = superevent.2.t
+	desc = superevent.2.d
+
+	is_triggered_only = no
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		country_exists = SIB
+	}
+
+	option = {
+		name = superevent.2.a
+
+		set_global_flag = Super_Event_Visible
+		set_global_flag = USSR_end
+		#play_song = "" #Доделать
+
+	}
+
+}
+
+country_event = {
+	id = superevent.3
+	title = superevent.3.t
+	desc = superevent.3.d
+
+	is_triggered_only = no
+	fire_only_once = yes
+	hidden = yes
+	
+	trigger = {
+		country_exists = BLR # Бочка в затычке
+	}
+
+	option = {
+		name = superevent.3.a
+
+		set_global_flag = Super_Event_Visible
+		set_global_flag = USSR_dissolve
+		play_song = "Anthem_of_the_Ussr"
+
+	}
+
+}

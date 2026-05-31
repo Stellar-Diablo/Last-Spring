@@ -7,3 +7,13 @@ KAZ_soviet = {
 	color = rgb { 150 20 20 }
 	color_ui = rgb { 150 20 20 }
 }
+
+UKR_communsit = {
+	color = rgb { 180 30 30 }
+	color_ui = rgb { 180 30 30 }
+}
+
+UKR_fascist = {
+	color = rgb { 115 80 40 }
+	color_ui = rgb { 115 80 40 }
+}

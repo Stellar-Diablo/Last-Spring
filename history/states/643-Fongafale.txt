@@ -6,8 +6,9 @@ state={
 	state_category = tiny_island
 
 	history={
-		owner = FIJ
-		add_core_of = FIJ
+		owner = TUV
+		add_core_of = TUV
+
 		buildings = {
 			infrastructure = 2
 			13056 = {
@@ -16,6 +17,10 @@ state={
 			13054 = {
 				naval_base = 1
 			}
+		}
+
+		victory_points = {
+			13056 1
 		}
 
 	}

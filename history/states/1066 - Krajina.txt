@@ -1,0 +1,29 @@
+state = {
+
+	id = 1066
+	name = "STATE_1066"
+	manpower = 1
+	state_category = town
+
+	history = { 
+		owner = YUG
+		add_core_of = CRO
+		add_core_of = YUG
+
+		victory_points = {
+			984 3
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 
+		3596 3601 6611 6614 984
+	}
+
+	local_supplies = 0.0
+
+}
+

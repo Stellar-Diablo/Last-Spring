@@ -1,0 +1,77 @@
+guiTypes = {
+
+    containerWindowType = {
+        name = "superevent_window"
+        position = {x = -460 y = -300}
+        orientation = center
+        origo = center
+        fade_time = 1
+        moveable = no
+        fade_type = linear
+        click_to_front = no
+        clipping = no
+
+        background = {
+            name = "Background"
+            quadTextureSprite = "GFX_superevent_bg"
+        }
+
+        iconType ={
+            name ="SuperEvent_nuke"
+            spriteType = "GFX_SuperEvent_nuke"
+            position = { x = 20.5 y = 50 }
+        }  
+
+        iconType ={
+            name ="SuperEvent_USSR_end"
+            spriteType = "GFX_SuperEvent_USSR_end"
+            position = { x = 20.5 y = 50 }
+        }  
+
+        iconType ={
+            name ="SuperEvent_USSR_dissolve"
+            spriteType = "GFX_SuperEvent_USSR_dissolve"
+            position = { x = 20.5 y = 50 }
+        }  
+
+        instantTextBoxType = {
+            name = "speech_text"
+            position = { x = 16 y = 435}
+            font = "hoi_36header"
+            format = right
+			maxWidth = 880
+			maxHeight = 36
+			vertical_alignment = center
+            text = "[get_super_event_quote]"
+        }
+
+        buttonType = {
+			name = "button_text_exit"
+			position = { x = 330 y = 545 }
+			quadTextureSprite = "GFX_close_button_246x60"
+			buttonFont = "hoi_20bs"
+			Orientation = center
+            format = center
+            buttonText = "[get_super_event_remark]"
+            clicksound = click_close
+		}
+
+        iconType ={
+            name ="title_event"
+            spriteType = "GFX_superevent_title"
+            position = { x = 110 y = -30 }
+            Orientation = center
+        } 
+        instantTextBoxType = {
+            name = "title_event_text"
+            position = { x = 240 y = -5 }
+            font = "hoi_36header"
+            format = center
+			maxWidth = 440
+			maxHeight = 36
+			vertical_alignment = center
+            text = "[get_super_event_title]"
+        }
+        
+    }
+}

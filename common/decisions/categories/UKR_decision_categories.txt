@@ -1,0 +1,17 @@
+UKR_russians = {
+
+	allowed = {
+		tag = UKR
+	}
+
+	visible = {
+		tag = UKR
+		any_owned_state = {
+			NOT = { state = 78 }
+			resistance < 90	
+		}
+		NOT = { country_exists = CRI }
+	}
+
+	visible_when_empty = yes
+}

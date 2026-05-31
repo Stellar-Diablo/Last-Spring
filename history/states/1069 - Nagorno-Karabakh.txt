@@ -1,0 +1,31 @@
+state = {
+
+	id = 1069
+	name = "STATE_1069"
+	manpower = 1
+	state_category = pastoral
+
+	history = { 
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RNK
+		add_core_of = AZR
+		add_core_of = ARM
+
+		victory_points ={
+			13389 2
+		}
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 
+		13389
+	}
+
+	local_supplies = 0.0
+
+}
+

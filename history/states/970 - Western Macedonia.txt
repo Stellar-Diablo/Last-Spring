@@ -2,32 +2,23 @@ state = {
 	id = 970
 	name = "STATE_970"
 	resources = {
-		chromium = 20.000
-		aluminium = 6.000
 	}
 
 	history = {
 		owner = YUG
-		buildings = {
-			infrastructure = 1
-			industrial_complex = 1
-		}
-		victory_points = {
-			833 2
-		}
-		victory_points = {
-			867 1
-		}
 		add_core_of = YUG
-		add_core_of = MAC
+		add_core_of = BOS
+
+		victory_points = {
+			9894 3
+		}
 	}
 
 	provinces = {
-		833 867 11856
+		3985 6942 6957 6983 9894
 	} 
-	manpower = 343550
-	buildings_max_level_factor = 1.000
-	state_category = pastoral
+	manpower = 1
+	state_category = town
 
 	local_supplies = 0.0 
 }

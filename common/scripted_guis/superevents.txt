@@ -1,0 +1,63 @@
+scripted_gui = {
+
+    superevent_gui = {
+
+        window_name = "superevent_window"
+        context_type = player_context
+
+        visible = {
+            NOT = { has_country_flag = superevent_off }
+			has_global_flag = Super_Event_Visible
+
+            is_ai = no
+        }
+
+        triggers = {
+			SuperEvent_USSR_end_visible = {
+				has_global_flag = USSR_end
+			}
+        }
+
+        triggers = {
+            SuperEvent_nuke_visible = {
+                has_global_flag = nuke
+            }
+        }
+
+        triggers = {
+            SuperEvent_USSR_dissolve_visible = {
+                has_global_flag = USSR_dissolve
+            }
+        }
+
+		###Кнопка###
+		effects = {
+			button_text_exit_click = {
+				clr_global_flag = Super_Event_Visible
+				
+				if = {
+					limit = {
+						has_global_flag = USSR_end
+					}
+					clr_global_flag = USSR_end
+				}
+
+				if = {
+					limit = {
+						has_global_flag = nuke
+					}
+					clr_global_flag = nuke
+				}
+
+				if = {
+					limit = {
+						has_global_flag = USSR_dissolve
+					}
+					clr_global_flag = USSR_dissolve
+				}
+            
+            }
+        }
+
+    }
+}

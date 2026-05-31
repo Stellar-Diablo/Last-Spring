@@ -1,0 +1,26 @@
+state = {
+
+	id = 1070
+	name = "STATE_1070"
+	manpower = 1
+	state_category = town
+
+	history = { 
+		owner = SOV
+		add_core_of = SOV
+		add_core_of = RNK
+		add_core_of = AZR
+		add_core_of = ARM
+
+		buildings = {
+			infrastructure = 2
+		}
+	}
+
+	provinces = { 
+		1467 1610 9715
+	}
+
+	local_supplies = 0.0
+
+}

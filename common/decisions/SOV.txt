@@ -1,3 +1,13 @@
+SOV_parties_struggle = {
+
+	SOV_parties ={
+
+		fire_only_once = yes
+
+	}
+
+}
+
 ###  ###   #   ###  #   #   #   #   #  ##    #   # #   #   #   ##
 #     #   # #  #    #  ##  # #  #  ##    #  # #  # #   #  ##  # #
 #     #   ###  ###  # # #  # #  # # #  ##   ###  # #   # # #   ##
@@ -88,14 +98,175 @@ SOV_dissolution = {
 		ai_will_do = { factor = 0 }
 
 		complete_effect = {
-			set_politics = {
-				ruling_party = democratic
-				elections_allowed = no
+
+			SOV = {
+				set_politics = {
+					ruling_party = democratic
+					elections_allowed = no
+				}
+				set_cosmetic_tag = SOV_dissolve # Почему-то через несколько дней после выдачи, цвет обратно меняется на стандартный. Притом если после этого опять выдать этот cosmetic_tag, то цвет остаётся 💔🥀
+
+				set_political_party = {
+					ideology = democratic
+					popularity = 38
+				}
+
+				set_political_party = {
+					ideology = fascism
+					popularity = 20
+				}
+
+				set_political_party = {
+					ideology = war_communism
+					popularity = 13
+				}
+
+				set_political_party = {
+					ideology = orthodox_communism
+					popularity = 8
+				}
+
+				set_political_party = {
+					ideology = reformist_communism
+					popularity = 15
+				}
+
+				set_political_party = {
+					ideology = neutrality
+					popularity = 5
+				}
+
+				set_political_party = {
+					ideology = militarism
+					popularity = 1.16
+				}
+
+				set_political_party = {
+					ideology = communism
+					popularity = 0
+				}
+
 			}
-			add_stability = -0.5
+			hidden_effect = {
+
+				217 = { set_state_name = SOV_Volgograd }
+				set_province_name = {
+					id = 3529
+					name = SOV_Volgograd
+				}
+
+				247 = { set_state_name = SOV_Tver }
+				set_province_name = {
+					id = 6245
+					name = SOV_Tver
+				}
+
+				195 = { set_state_name = SOV_StPetersburg }
+				set_province_name = {
+					id = 3151
+					name = SOV_StPetersburg
+				}
+
+				829 = { set_state_name = SOV_Pokrovsk }
+				set_province_name = {
+					id = 11523
+					name = SOV_Pokrovsk
+				}
+				set_province_name = {
+					id = 9432
+					name = SOV_Baronsk
+				}
+
+				400 = { set_state_name = SOV_Vyatka }
+				set_province_name = {
+					id = 6124
+					name = SOV_Vyatka
+				}
+
+				252 = { set_state_name = SOV_Nizhny_Novgorod }
+				set_province_name = {
+					id = 11375
+					name = SOV_Nizhny_Novgorod
+				}
+
+				###828
+				set_province_name = {
+					id = 9628
+					name = SOV_Vladikavkaz
+				}
+
+				653 = { set_state_name = SOV_Yekaterinburg }
+				set_province_name = {
+					id = 1821
+					name = SOV_Yekaterinburg
+				}
+
+				251 = { set_state_name = SOV_Samara
+				set_province_name = {
+					id = 11225
+					name = SOV_Samara
+				}
+			}
+			
+			release = EST
+			release = LAT
+			release = LIT
+			release = BLR
+			release = UKR
+			137 = { transfer_state_to = UKR }
+			1057 = { transfer_state_to = UKR }
+			release = MOL
+			1063 = {
+				transfer_state_to = MOL
+				set_demilitarized_zone = yes
+				add_core_of = TRN
+			}
+			release = GEO
+			826 = {
+				set_demilitarized_zone = yes
+			}
+			1049 = {
+				set_demilitarized_zone = yes
+			}
+			release = AZR
+			release = ARM
+			release = KAZ
+			release = UZB
+			release = KYR
+			release = TAJ
+			release = TMS
+			
+			end_puppet = AFG
+			MON = {
+				leave_faction = yes
+			}
+			POL = {
+				leave_faction = yes
+			}
+			CZE = {
+				leave_faction = yes
+			}
+			HUN = {
+				leave_faction = yes
+			}
+			ROM = {
+				leave_faction = yes
+			}
+			BOL = {
+				leave_faction = yes
+			}
+			SOV = {
+				leave_faction = yes
+			}
+
+			WGR = {
+				annex_country = {
+					target = DDR
+				}
+			}
+
+			}
 		}
-
-
 
 	}
 

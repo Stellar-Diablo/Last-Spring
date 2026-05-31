@@ -1,0 +1,42 @@
+spriteTypes = {
+	###Картиночки###
+	SpriteType = {
+		name = "GFX_SuperEvent_nuke"
+		texturefile = "gfx/interface/superevent_nuke.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_SuperEvent_USSR_end"
+		texturefile = "gfx/interface/superevent_USSR_end.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_SuperEvent_USSR_dissolve"
+		texturefile = "gfx/interface/superevent_USSR_dissolve.dds"
+	}
+	###Интерфейс###
+	SpriteType = {
+		name = "GFX_superevent_bg"
+		texturefile = "gfx/interface/superevent_bg.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_superevent_title"
+		texturefile = "gfx/interface/superevent_title.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_close_button_180x40"
+		textureFile = "gfx/interface/button_180x40.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_close_button_246x60"
+		textureFile = "gfx/interface/button_246x60.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_close_button_280x60"
+		textureFile = "gfx/interface/button_280x60.dds"
+	}
+}

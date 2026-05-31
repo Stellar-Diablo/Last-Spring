@@ -1,0 +1,26 @@
+state={
+	id = 1074
+	name = "STATE_1074"
+	manpower = 1
+	state_category = tiny_island
+
+	history={
+		add_core_of = DMN
+		owner = DMN
+		buildings = {
+			infrastructure = 2
+			7123 = {
+				naval_base = 1
+			}
+		}
+		victory_points = {
+			7123 1
+		}
+	}
+
+	provinces={
+		7123 
+	}
+
+	local_supplies=0.0 
+}
