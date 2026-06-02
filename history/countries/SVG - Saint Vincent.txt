@@ -1,4 +1,4 @@
-capital = 1672
+capital = 1072
 
 #oob = "SVG_1982"
 

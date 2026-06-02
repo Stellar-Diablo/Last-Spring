@@ -1,4 +1,4 @@
-capital = 1678
+capital = 1078
 
 #oob = "SKN_1982"
 

@@ -438,8 +438,8 @@ ANG = {
 }
 
 COG = {
-	color = rgb { 40 50 160 }
-	color_ui = rgb { 40 50 160 }
+	color = rgb { 10 165 10 }
+	color_ui = rgb { 10 165 10 }
 }
 MZB = {
 	color = rgb { 112 62 90 }
@@ -1387,4 +1387,9 @@ AAB = {
 SKN = {
 	color = rgb { 205 200 70 }
 	color_ui = rgb { 205 200 70 }
+}
+
+RCG = {
+	color = rgb { 180 40 40 }
+	color_ui = rgb { 180 40 40 }
 }

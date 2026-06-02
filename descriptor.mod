@@ -11,5 +11,5 @@ tags={
 }
 name="Last Spring"
 supported_version="1.17.*.*"
-replace_path="common/decisions"
-replace_path="common/decisions/categories"
+replace_path="common/bookmarks"
+

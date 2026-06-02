@@ -2,7 +2,7 @@ ideas = {
 	
 	country = {
 
-		SOV_сommunist_influence = {
+		SOV_communist_influence = {
 
 			removal_cost = -1
 
@@ -20,7 +20,7 @@ ideas = {
 
 		}
 
-		SOV_war_сommunist_influence = {
+		SOV_war_communist_influence = {
 
 			removal_cost = -1
 
