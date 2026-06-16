@@ -10,6 +10,8 @@ tags={
 	"Gameplay"
 }
 name="Last Spring"
-supported_version="1.17.*.*"
+supported_version="1.19.*.*"
 replace_path="common/bookmarks"
-
+replace_path="common/national_focus"
+replace_path="history/states"
+replace_path="map"
