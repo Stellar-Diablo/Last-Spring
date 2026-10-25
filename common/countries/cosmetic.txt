@@ -17,3 +17,8 @@ UKR_fascist = {
 	color = rgb { 115 80 40 }
 	color_ui = rgb { 115 80 40 }
 }
+
+BLR_democratic = {
+	color = rgb { 200 200 200 }
+	color_ui = rgb { 180 180 180 }
+}

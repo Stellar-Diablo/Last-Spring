@@ -132,6 +132,10 @@ focus_tree = {
 			focus = SIB_tuva_question
 		}
 
+		completion_reward = {
+			YAK = { country_event = Siberia.4 }
+		}
+
 	}
 
 	focus = {
@@ -148,6 +152,10 @@ focus_tree = {
 		}
 		prerequisite = {
 			focus = SIB_tuva_question
+		}
+
+		completion_reward = {
+			BYA = { country_event = Siberia.5 }
 		}
 
 	}

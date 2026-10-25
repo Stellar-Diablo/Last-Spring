@@ -17,3 +17,8 @@ set_politics = {
 set_popularities = {
 	orthodox_communism = 100
 }
+
+#LS Shit
+add_ideas = {
+	UN
+}

@@ -1,6 +1,6 @@
 ﻿capital = 295 # Leopoldville/Kinshaasa
 
-set_oob = "COG_1982"
+#set_oob = "COG_1982"
 
 # Starting tech
 set_technology = {
@@ -30,4 +30,9 @@ set_politics = {
 }
 set_popularities = {
 	fascism = 100
+}
+
+#LS Shit
+add_ideas = {
+	UN
 }

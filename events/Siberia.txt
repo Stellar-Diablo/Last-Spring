@@ -66,14 +66,26 @@ country_event = {
 	
 	fire_only_once = yes
 
+	trigger = {
+		original_tag = SIB
+		OR = {
+			has_global_flag = sakha_yes
+			has_global_flag = sakha_yes_no
+			has_global_flag = sakha_no
+		}
+	}
+
 	option = {
 		name = Siberia.2.a
 		trigger = {
 			has_global_flag = sakha_yes
 		}
-		annex_country = {
-			target = YAK
+		SIB = { 
+			annex_country = {
+				target = YAK
+			} 
 		}
+		
 		hidden_effect = {
 			876 = { add_core_of = SIB }
 			877 = { add_core_of = SIB }
@@ -102,9 +114,13 @@ country_event = {
 		trigger = {
 			has_global_flag = sakha_yes_no
 		}
-		puppet = {
-			target = YAK
+
+		SIB = {
+			puppet = {
+				target = YAK
+			}
 		}
+
 		hidden_effect = {
 			1054 = { 
 				set_demilitarized_zone = no 
@@ -190,7 +206,16 @@ country_event = {
 	desc = {
 		text = Siberia.3.d.c
 	}
-	
+
+	trigger = {
+		original_tag = SIB
+		OR = {
+			has_global_flag = buryatia_yes
+			has_global_flag = buryatia_yes_no
+			has_global_flag = buryatia_no
+		}
+	}
+
 	fire_only_once = yes
 
 	option = {
@@ -278,4 +303,56 @@ country_event = {
 		}
 	}
 
+}
+
+country_event = {
+	id = Siberia.4
+
+	fire_only_once = yes
+
+	trigger = {
+		original_tag = YAK
+		SIB = { has_completed_focus = SIB_sakha_question }
+	}
+
+	option = {
+		name = Siberia.4.a
+		set_global_flag = sakha_yes
+	}
+
+	option = {
+		name = Siberia.4.b
+		set_global_flag = sakha_yes_no
+	}
+
+	option = {
+		name = Siberia.4.c
+		set_global_flag = sakha_no
+	}
+}
+
+country_event = {
+	id = Siberia.5
+
+	fire_only_once = yes
+
+	trigger = {
+		original_tag = BYA
+		SIB = { has_completed_focus = SIB_buryatia_question }
+	}
+
+	option = {
+		name = Siberia.5.a
+		set_global_flag = buryatia_yes
+	}
+
+	option = {
+		name = Siberia.5.b
+		set_global_flag = buryatia_yes_no
+	}
+
+	option = {
+		name = Siberia.5.c
+		set_global_flag = buryatia_no
+	}
 }

@@ -1,4 +1,4 @@
-state={
+state = {
 	id=433
 	name="STATE_433"
 	provinces={
@@ -6,7 +6,7 @@ state={
 	}
 	history={
 		owner = RAJ
-		add_core_of = RJP
+		add_core_of = RAJ
 		buildings = {
 			infrastructure = 1
 			4915 = {
@@ -26,6 +26,5 @@ state={
 	state_category = rural
 	manpower=11786000
 	buildings_max_level_factor=1.000
-	state_category=town
 	local_supplies=9.000
 }

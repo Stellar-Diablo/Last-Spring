@@ -1,0 +1,34 @@
+﻿capital = 277
+
+oob = "MEX_1936"
+
+# Starting tech
+set_technology = {
+	infantry_weapons = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	interwar_antiair = 1
+	
+	fuel_silos = 1
+	fuel_refining = 1
+}
+
+set_convoys = 45
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1934.7.1"
+	election_frequency = 72
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 18
+	fascism = 20
+	communism = 9
+	neutrality = 53
+}
+
+#LS Shit
+add_ideas = {
+	UN
+}

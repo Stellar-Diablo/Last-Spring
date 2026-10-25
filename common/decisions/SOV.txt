@@ -17,7 +17,7 @@ SOV_parties_struggle = {
 SOV_dissolution = {
 
 ###Литва##########################################
-	SOV_lithuania = {
+	SOV_lithuania_stabilization = {
 
 		cost = 100
 		fire_only_once = yes

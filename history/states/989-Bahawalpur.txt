@@ -7,7 +7,7 @@ state={
 
 	history={
 		owner = PAK
-		add_core_of = RJP
+		add_core_of = PAK
 		buildings = {
 			infrastructure = 1
 		}

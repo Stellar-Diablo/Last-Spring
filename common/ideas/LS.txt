@@ -1,6 +1,12 @@
 ideas = {
-	
+
 	country = {
+
+		TEST = {
+			allowed = {
+				tag = ENG
+			}
+		}
 
 		SOV_communist_influence = {
 
@@ -79,6 +85,23 @@ ideas = {
 			modifier = {
 				stability_factor = 0.01
 				consumer_goods_factor = -0.05
+			}
+
+		}
+
+		### Международные организации
+		UN = {
+
+		}
+
+		WEU = {
+
+		}
+
+		EC = {
+
+			modifier = {
+				custom_modifier_tooltip = PLACEHOLDER
 			}
 
 		}

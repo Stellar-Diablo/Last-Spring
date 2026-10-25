@@ -1,4 +1,4 @@
-version="0.0.1"
+version="0.0.2"
 tags={
 	"Alternative History"
 	"Events"
@@ -11,7 +11,3 @@ tags={
 }
 name="Last Spring"
 supported_version="1.19.*.*"
-replace_path="common/bookmarks"
-replace_path="common/national_focus"
-replace_path="history/states"
-replace_path="map"

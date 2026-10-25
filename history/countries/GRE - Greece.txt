@@ -1,0 +1,39 @@
+﻿capital = 47
+
+oob = "GRE_1936"
+
+set_research_slots = 3
+
+set_technology = {
+	infantry_weapons = 1
+	tech_mountaineers = 1
+	tech_support = 1		
+	tech_engineers = 1
+	tech_recon = 1
+	tech_trucks = 1
+	gw_artillery = 1
+	fuel_silos = 1
+	synth_oil_experiments = 1
+}
+
+set_convoys = 10
+
+set_politics = {
+	ruling_party = neutrality
+	last_election = "1935.6.9"
+	election_frequency = 7
+	elections_allowed = yes # none after offset 1
+}
+set_popularities = {
+	democratic = 43
+	fascism = 2
+	communism = 17
+	neutrality = 38
+}
+
+set_convoys = 80
+
+#LS Shit
+add_ideas = {
+	UN
+}
